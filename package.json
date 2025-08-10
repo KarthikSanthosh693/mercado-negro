@@ -1,0 +1,12 @@
+{
+  "name": "mercado-negro",
+  "version": "1.0.0",
+  "description": "Not a Fictional demo: Mercado Negro — at your own risk spooky marketplace (not safe)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
